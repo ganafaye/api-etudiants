@@ -143,7 +143,7 @@ Le contrat devient ainsi la source de vérité commune.
 
 L'architecture du projet repose sur une chaîne de transformation allant du contrat OpenAPI jusqu'à son utilisation dans les applications.
 
-![Architecture globale du projet API-First](docs/images/architecture-globale.png)
+<img width="843" height="561" alt="image" src="https://github.com/user-attachments/assets/d1de797f-1e42-4540-a3a5-7cd992a10276" />
 
 **Figure 1 — Architecture globale de l'approche API-First.**
 
@@ -544,9 +544,9 @@ npx @redocly/cli lint openapi.yaml
 
 ## 16.3 Consulter le workflow
 
-Accéder à :
+<img width="502" height="268" alt="image" src="https://github.com/user-attachments/assets/2e17c600-db3f-41ca-9412-5bae19ffd8d2" />
 
-[GitHub Actions — api-etudiants](https://github.com/ganafaye/api-etudiants/actions)
+Accéder à :
 
 Les exécutions permettent de suivre les étapes de validation, de génération, de construction et de publication.
 
@@ -569,61 +569,42 @@ Les instructions de lancement propres à chaque application sont à consulter da
 - Accès aux packages GitHub nécessaires.
 - Configuration des accès au registre GitHub Packages lorsque cela est requis.
 
-# 17. Captures d'écran du projet
 
-Cette section permet de visualiser les principales étapes de réalisation.
 
-Les images seront regroupées dans le dossier :
-
-```text
-docs/
-└── images/
-    ├── architecture-globale.png
-    ├── contrat-openapi.png
-    ├── validation-redocly.png
-    ├── beeceptor-mock-server.png
-    ├── github-actions.png
-    ├── generation-packages.png
-    ├── github-packages.png
-    ├── frontend-react.png
-    ├── backend-springboot.png
-    ├── swagger-ui.png
-    └── tests-crud.png
-```
 
 ## 17.1 Architecture globale
 
-![Architecture globale](docs/images/architecture-globale.png)
+<img width="1536" height="1024" alt="Architecture API-first _ Simulation et intégration" src="https://github.com/user-attachments/assets/98f5f914-0b58-4844-91dd-2cee3a3008a1" />
 
 *Figure 1 — Vue d'ensemble de l'architecture API-First.*
 
 ## 17.2 Contrat OpenAPI
 
-![Contrat OpenAPI](docs/images/contrat-openapi.png)
+<img width="430" height="404" alt="image" src="https://github.com/user-attachments/assets/b53eceba-37dd-44d7-8e48-47fdd13c636e" />
 
 *Figure 2 — Structure du contrat OpenAPI dans le fichier openapi.yaml.*
 
 ## 17.3 Validation Redocly
 
-![Validation Redocly](docs/images/validation-redocly.png)
+<img width="443" height="353" alt="image" src="https://github.com/user-attachments/assets/b4e6b6a5-912b-4dce-8a64-de2fc08535dd" />
 
 *Figure 3 — Résultat de la validation du contrat avec Redocly CLI.*
 
 ## 17.4 Mock Server Beeceptor
 
-![Beeceptor](docs/images/beeceptor-mock-server.png)
+<img width="980" height="490" alt="image" src="https://github.com/user-attachments/assets/52eda2a9-10b6-406b-8843-e67a1c28d4d6" />
 
 *Figure 4 — Configuration du serveur simulé et des endpoints.*
 
 ## 17.5 Pipeline GitHub Actions
 
-![GitHub Actions](docs/images/github-actions.png)
+<img width="901" height="592" alt="image" src="https://github.com/user-attachments/assets/54c3b4be-a97c-4ab7-807a-c7bfdf3249c3" />
 
 *Figure 5 — Exécution du workflow de génération et de publication.*
 
 ## 17.6 Génération des packages
 
-![Génération des packages](docs/images/generation-packages.png)
+<img width="980" height="494" alt="image" src="https://github.com/user-attachments/assets/0d941466-cc65-4cfb-9fe9-be80abbf30d7" />
 
 *Figure 6 — Génération des composants serveur, modèles et client.*
 
@@ -635,19 +616,20 @@ docs/
 
 ## 17.8 Frontend React
 
-![Frontend React](docs/images/frontend-react.png)
+<img width="1293" height="594" alt="WhatsApp Image 2026-12-08 at 12 35 54" src="https://github.com/user-attachments/assets/ee8220be-2434-4305-9608-fb39116d5e62" />
+
 
 *Figure 8 — Interface de l'application React.*
 
 ## 17.9 Backend Spring Boot
-
-![Backend Spring Boot](docs/images/backend-springboot.png)
+<img width="980" height="492" alt="image" src="https://github.com/user-attachments/assets/e2eb9f68-a3f1-481a-8623-10782692ae6b" />
 
 *Figure 9 — Backend Spring Boot et intégration des modèles générés.*
 
 ## 17.10 Swagger UI
 
-![Swagger UI](docs/images/swagger-ui.png)
+<img width="729" height="387" alt="image" src="https://github.com/user-attachments/assets/ee841e5a-55ea-4b87-ab07-e1fddd062abe" />
+
 
 *Figure 10 — Documentation interactive des endpoints de l'API.*
 
